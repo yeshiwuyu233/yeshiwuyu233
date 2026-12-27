@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yeshiwuyu233/yeshiwuyu233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Chenhao Xi
 
-Here are some ideas to get you started:
+**MS in Quantitative Finance Candidate · NYU Stern School of Business**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Empirical Macro & Quantitative Research · Systems & Full-Stack Engineering*
+
+[![Email](https://img.shields.io/badge/Email-yeshiwuyu%40gmail.com-1B365D?style=flat-square)](mailto:yeshiwuyu@gmail.com)
+[![Focus](https://img.shields.io/badge/Research-Macro_%7C_Quant_%7C_Cross--Market-2A7B88?style=flat-square)](#quantitative--macro-research)
+[![Systems](https://img.shields.io/badge/Engineering-Swift_%7C_Python_%7C_Home_Automation-C8962E?style=flat-square)](#systems--product-engineering)
+
+</div>
+
+---
+
+## About
+
+I build reproducible empirical research pipelines across macro, FX, commodities, and China A-share equities—and engineer native macOS/iPadOS utilities and modular smart-home systems on the side. My work focuses on causal backtesting discipline, econometric rigor, and clean zero-bloat system design.
+
+---
+
+## Quantitative & Macro Research
+
+| Project | Focus | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[macro-usd-gold-cnh-research](https://github.com/yeshiwuyu233/macro-usd-gold-cnh-research)** | Cross-Market Macro & Precious Metals | Endogenous Sup-F break (`2022-03-25`), China–US 10Y spread & USD/CNH transmission, exact 3-factor RMB gold decomposition, SGE Mainboard vs. Intl. Board premiums, dual-leg OOS hedging (`95.1%` 12W HE), and 13-page institutional PDF report. | `Python` · `Statsmodels` · `VAR/GIRF` |
+| **[china-microcap-rotation](https://github.com/yeshiwuyu233/china-microcap-rotation)** | China A-Share Style Rotation & Asset Allocation | Strictly causal (`T → T+1 → T+2`) Market Breadth + Active Order Flow timing framework (`42.54%` CAGR, 13/13 winning years) with `AU9999.SGE` gold overlay (`1.79` Sharpe), bilingual PDF reports & 21-slide deck. | `Python` · `Polars` · `Backtesting` |
+| **[quant-platform-analyse-public](https://github.com/yeshiwuyu233/quant-platform-analyse-public)** | Quant Research & Execution Replay Snapshot | Sanitized source snapshot covering point-in-time CSI constituent screening, 6-state CFFEX (`IF/IC/IM`) futures timing replay, corporate-action & price-limit adjustments, and dual SHA-256 pre-open signal auditing. | `Python` · `Flask` · `Pandas` |
+
+---
+
+## Systems & Product Engineering
+
+| Project | Focus | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[WuyuDisplay](https://github.com/yeshiwuyu233/WuyuDisplay)** | macOS & iPadOS Second-Display App | Open-source USB/Wi-Fi extended display for Mac & iPad built on ScreenCaptureKit and VideoToolbox—featuring touch, Magic Keyboard, Core Audio two-way sound, freeze/annotate, and live multi-region monitoring. | `Swift` · `ScreenCaptureKit` · `Core Audio` |
+| **[home-atlas-ha](https://github.com/yeshiwuyu233/home-atlas-ha)** | Modular Smart-Home Architecture | Production Home Assistant OS blueprint featuring a zero-build 3D interactive floorplan UI, TeslaMate cockpit with pure-stdlib PostgreSQL exporter, ESPHome Dooya curtain UART firmware, LocalTuya 5.2.3 patches, and Apple HomeKit tuning. | `JavaScript (ESM)` · `Python` · `ESPHome` |
+| **[ai-prediction](https://github.com/yeshiwuyu233/ai-prediction)** | Consumer AI Product Specification | Open-source MVP design and architecture blueprint for *AI Prediction Arena*, a Chinese-first virtual-credit event prediction game with multi-persona LLM analysis. | `Product Spec` · `Architecture` |
+
+---
+
+## Technical Stack
+
+- **Quantitative & Data:** Python (`Polars`, `Pandas`, `NumPy`, `Statsmodels`, `SciPy`, `Matplotlib`), SQL / PostgreSQL, Econometrics (Sup-F, HAC OLS, VAR / GIRF / FEVD), Causal Backtesting & Execution Simulation.
+- **Systems & Applications:** Swift (`ScreenCaptureKit`, `VideoToolbox`, `Core Audio`), JavaScript (Zero-Build ES Modules / Web Components), Flask, Home Assistant OS, ESPHome / ESP32-C3, Git & Linux.
